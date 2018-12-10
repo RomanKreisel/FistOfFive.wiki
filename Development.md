@@ -12,4 +12,4 @@
 ## How to start the client in development mode
 1. After setting up your development environment, switch into directory "client" and execute `npm install`
 1. Now call `npm start` to start the client, you can stop it with `ctrl+c`
-1. With you favorite web browser, go to http://localhost:8080
+1. With you favorite web browser, go to http://localhost:4200
